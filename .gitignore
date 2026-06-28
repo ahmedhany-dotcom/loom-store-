@@ -1,0 +1,17 @@
+# Editor / tooling
+.claude/
+.mcp.json
+node_modules/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local drafts (superseded by index.html)
+loom.html
+loom-brand.html
+
+# Separate experiments / large assets (publish on purpose, not by default)
+my-shopify-theme/
+*.mp4
